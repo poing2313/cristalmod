@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": { "A": { "item": "minecraft:amethyst_shard" }, "S": { "item": "minecraft:stick" } },
+  "pattern": [ "AAA", " S ", " S " ],
+  "result": { "id": "cristalmod:crystal_pickaxe", "count": 1 }
+}

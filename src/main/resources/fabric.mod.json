@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "cristalmod",
+	"version": "${version}",
+	"name": "Cristal Mod",
+	"description": "Adiciona o Porco de Cristal, o Bloco de Cristal e a Picareta de Cristal.",
+	"authors": ["Voce"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.cristalmod.CristalMod"],
+		"client": ["com.cristalmod.client.CristalModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

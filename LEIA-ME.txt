@@ -1,0 +1,27 @@
+COMO OBTER E USAR O MOD (sem programar)
+
+PARTE 1 - GERAR O .JAR NO GITHUB (gratis)
+1. Crie conta em https://github.com e clique em "New repository".
+   Nome: cristalmod. Deixe "Public". Clique "Create repository".
+2. Na pagina do repositorio, clique em "uploading an existing file".
+3. Abra esta pasta no seu PC, selecione TUDO que esta dentro dela
+   (incluindo a pasta .github, se aparecer; se nao aparecer, veja o passo 4)
+   e arraste para a pagina. Clique "Commit changes".
+4. Se a pasta .github NAO foi enviada: clique em "Add file" > "Create new file",
+   no nome digite exatamente  .github/workflows/build.yml
+   cole o conteudo do arquivo build.yml (que esta na pasta .github/workflows) e
+   clique "Commit changes".
+5. Clique na aba "Actions". Espere o circulo amarelo virar verde (uns 3-6 min).
+   Se pedir, clique em "I understand my workflows, enable them" e depois
+   em "Compilar mod" > "Run workflow".
+6. Clique na execucao concluida e, la embaixo em "Artifacts", baixe "cristalmod-jar".
+   Extraia o zip: use o arquivo cristalmod-1.0.0.jar (NAO o que termina em -sources).
+
+PARTE 2 - INSTALAR NO MINECRAFT (Java Edition 1.21)
+1. Instale o Fabric Loader: https://fabricmc.net/use  (escolha Minecraft 1.21).
+2. Baixe o Fabric API para 1.21: https://modrinth.com/mod/fabric-api
+3. Coloque o Fabric API .jar E o cristalmod-1.0.0.jar na pasta de mods:
+   Windows: aperte Win+R, digite  %appdata%\.minecraft\mods  (crie a pasta mods se nao existir)
+4. Abra o launcher, escolha o perfil "fabric-loader-1.21" e jogue.
+5. Crie um mundo criativo. Procure: Ovo do Porco de Cristal (aba Ovos), Picareta de Cristal
+   (Ferramentas) e Bloco de Cristal (Blocos de construcao).
